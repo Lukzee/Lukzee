@@ -13,14 +13,16 @@
 
 ## 🚀 About Me
 
-I am a results-driven **Senior Full-Stack & Backend Software Engineer** with **7+ years of experience** architecting, shipping, and operating production web, mobile, desktop, and AI-driven applications. 
+I am a results-driven **Senior Full-Stack & Backend Software Engineer** with **7+ years of experience** architecting, shipping, and operating production web, mobile, desktop, and AI-driven applications end-to-end. 
 
-As founder and lead engineer of **[SOFTBREIN](https://softbrein.com/)**, I have architected and deployed **200+ production systems** across education, healthcare, and business automation — owning database schema design, REST API contracts, security workflows, and frontend UI end-to-end. I am also the founder of **[ComfyLearn](https://comfylearnhub.com/)**, an AI-powered learning ecosystem, along with two companion intelligent 3D learning platforms (**Atina** and **Zer0**).
+As founder and software engineer of **[SOFTBREIN](https://softbrein.com/)**, I run an agency-model software practice building and maintaining production platforms for schools, hospitals, and businesses across Nigeria — owning schema design, REST APIs, deployment pipelines (cPanel, Render, Netlify), and ongoing maintenance end-to-end. Institutional and enterprise client engagements include **Maxzeeton Technology**, **Nurul Huda International Academy**, **The Cloakroom**, and **Tuplant Technologies**.
 
-- 🧠 **Applied NLP / AI Model:** Fine-tuned Transformer intent classifier (**MiniLM to ONNX**, 97.3% F1, 22.8ms latency).
+I am also the founder & CEO of **[ComfyLearn](https://comfylearnhub.com/)** (Apr 2025 – Present), an AI-powered learning platform with real-time 3D interfaces (**Atina** and **Zer0**).
+
+- 🧠 **Applied AI & CV:** Fine-tuned Transformer intent classifier (**MiniLM to ONNX**, 97.3% F1, 22.8ms CPU latency) and computer-vision biometric systems (face-api.js, WebRTC, and AI + rule-based liveness detection).
 - 🔭 **Currently Building:** [ComfyLearn](https://comfylearnhub.com/) (AI-driven SaaS edtech ecosystem), [Atina](https://comfylearnhub.com/) (3D AI adaptive mentor), and [Zer0](https://comfylearnhub.com/) (3D interactive simulation).
-- 💼 **Founder & Lead Architect:** **SOFTBREIN** (200+ production applications, CBT platforms, hospital ERPs, biometric auth, and reporting pipelines).
-- 🎓 **Education:** Post Graduate Diploma (PGD) in Computer Science (Joseph Sarwuan Tarka University, 2025) • Higher National Diploma (HND) in Computer Science (Federal Polytechnic Bauchi, 2022).
+- 💼 **Founder & Software Engineer:** **SOFTBREIN** (delivering production platforms across healthcare, education, e-commerce, and agritech).
+- 🎓 **Education:** Post Graduate Diploma (PGD) in Computer Science (Joseph Sarwuan Tarka University, 2025; Capstone: AI + Rule-Based Liveness Detection) • Higher National Diploma (HND) in Computer Science (Federal Polytechnic Bauchi, 2022).
 - 📜 **Certifications:** Elements of AI (University of Helsinki & Reaktor).
 - 🌍 **Work Preference:** Bauchi, Nigeria • **Open to Global Remote Roles & Strategic Contracts**.
 
@@ -42,9 +44,10 @@ As founder and lead engineer of **[SOFTBREIN](https://softbrein.com/)**, I have 
 ### 🌐 Frontend & Client-Side
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Electron.js-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron.js" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
@@ -64,15 +67,16 @@ As founder and lead engineer of **[SOFTBREIN](https://softbrein.com/)**, I have 
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
-### 🧠 AI, Security & Architecture
+### 🧠 Applied AI, CV, Deployment & Tooling
 <p align="left">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
-  <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow.js" />
-  <img src="https://img.shields.io/badge/Biometric_Auth-2C3E50?style=for-the-badge&logo=auth0&logoColor=white" alt="Biometrics" />
-  <img src="https://img.shields.io/badge/System_Architecture-34495E?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Architecture" />
-  <img src="https://img.shields.io/badge/Data_Dashboards-16A085?style=for-the-badge&logo=googlecharts&logoColor=white" alt="Analytics" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers" />
+  <img src="https://img.shields.io/badge/Computer_Vision-5C3D2E?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" />
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
   <img src="https://img.shields.io/badge/Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -83,11 +87,15 @@ As founder and lead engineer of **[SOFTBREIN](https://softbrein.com/)**, I have 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[ComfyLearn](https://comfylearnhub.com/)** | AI-powered SaaS edtech platform pairing personalized 24/7 AI tutoring with curriculum roadmaps and progress tracking. | React, Python (FastAPI), Laravel, AI Services |
-| **Atina** | Intelligent 3D AI virtual learning mentor companion with real-time adaptive guidance based on user performance data. | 3D Graphics, Three.js, WebSockets, Python |
-| **Atina ICL-1 (Transformer Router)** | Fine-tuned Transformer intent classification microservice (`MiniLM-L3-v2` on 11.8k samples) with 6-capability semantic routing. Exported to ONNX Runtime (22.8ms latency, 97.3% F1 score, 99.4% precision). | PyTorch, Hugging Face, ONNX, Flask, NLP |
-| **Zer0** | Immersive 3D interactive learning simulation environment bridging theoretical concepts with scenario-based exercises. | Interactive 3D, Physics Nodes, Simulation API |
+| **Atina** | Intelligent 3D AI virtual learning companion with real-time adaptive guidance based on user performance data. | Three.js, React Three Fiber, WebSockets, Python |
+| **Atina ICL-1 (Transformer Router)** | Fine-tuned Transformer intent classification microservice (`MiniLM-L3-v2` on 11.8k samples) with 6-capability semantic routing exported to ONNX Runtime (22.8ms latency, 97.3% F1 score, 99.4% precision). | PyTorch, Hugging Face, ONNX, Flask, NLP |
+| **Zer0** | Immersive 3D interactive learning simulation environment bridging theoretical concepts with scenario-based exercises. | Interactive 3D, Three.js, Physics Nodes, Simulation API |
+| **Computer Vision & Biometrics** | Applied computer-vision tools (face-api.js, WebRTC) and AI + rule-based liveness-detection system (PGD Capstone 2025) underpinning client biometric authentication. | face-api.js, WebRTC, Python, Computer Vision, Liveness Detection |
+| **Maxzeeton Enterprise Suite** | Suite of production systems: school management & website (2023), e-health platform (2024), Edupage LMS (2024), file management, and an Electron.js bus-ticketing desktop app (2025). | Laravel, MySQL, Electron.js, REST APIs |
 | **SOFTBREIN Hospital & Pharmacy ERP** | Comprehensive clinical stock, batch tracking, expiry notification, and billing management for Islamic Medical Center. | Laravel, MySQL, Role-based Access, Reporting |
-| **NHIA CBT Engine** | High-reliability computer-based testing system handling high concurrent exam delivery, automated grading, and anti-tamper logic. | PHP, MySQL, Offline-Resilient Caching, Analytics |
+| **NHIA CBT Engine & School Portal** | High-reliability offline CBT examination engine, public website (nhiag.org), offline performance management, and customized upgraded school portal (`portal.nhiag.org`). | PHP, Laravel, MySQL, Offline-Resilient Caching, Analytics |
+| **The Cloakroom Storefront** | Core storefront and backend commerce logic for an early-stage e-commerce platform (`dcloakroom.com`). | Laravel, MySQL, Payment/Commerce Flows |
+| **Tuplant Technologies Agritech MVP** | System architecture and MVP backend for an AI-based agricultural technology product (`tuplant.com`). | Python, REST APIs, System Architecture |
 | **Student Performance Management (PMS)** | Longitudinal performance analytics system visualizing student academic progress using interactive charts and graphs. | Laravel, MySQL, Data Visualization, Report Card Gen |
 
 ---
