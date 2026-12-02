@@ -5,7 +5,7 @@
   <a href="https://github.com/Lukzee"><img src="https://img.shields.io/badge/Status-Open%20to%20Remote%20Software%20Engineering%20Roles-success?style=for-the-badge&logo=statuspage" alt="Status"></a>
   <a href="mailto:ibrahimlukman189@gmail.com"><img src="https://img.shields.io/badge/Email-ibrahimlukman189%40gmail.com-blue?style=for-the-badge&logo=gmail" alt="Email"></a>
   <a href="https://x.com/tenn_whiterose"><img src="https://img.shields.io/badge/Twitter-%40tenn__whiterose-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter"></a>
-  <a href="https://softbrein.com"><img src="https://img.shields.io/badge/Website-SoftBrein-ff014f?style=for-the-badge" alt="SoftBrein"></a>
+  <a href="https://lukzee.github.io/lukzeetech"><img src="https://img.shields.io/badge/Website-Portfolio-ff014f?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://comfylearnhub.com"><img src="https://img.shields.io/badge/EdTech-ComfyLearn-9cf?style=for-the-badge" alt="ComfyLearn"></a>
 </p>
 
@@ -106,7 +106,7 @@ I am also a **Software Engineer (Full-Stack & AI)** at **[ComfyLearn](https://co
 - 📧 **Direct Email:** [ibrahimlukman189@gmail.com](mailto:ibrahimlukman189@gmail.com)
 - 💬 **WhatsApp / Call:** [+234 814 835 5580](tel:+2348148355580)
 - 🐦 **Twitter / X:** [@tenn_whiterose](https://x.com/tenn_whiterose)
-- 🌐 **Websites:** [softbrein.com](https://softbrein.com/) • [comfylearnhub.com](https://comfylearnhub.com/) • [blog.comfylearnhub.com](https://blog.comfylearnhub.com/)
+- 🌐 **Websites:** [lukzee.github.io/lukzeetech](https://lukzee.github.io/lukzeetech/)
 
 <p align="center">
   <em>"Building scalable systems, intelligent AI agents, and impactful tech solutions."</em><br>
