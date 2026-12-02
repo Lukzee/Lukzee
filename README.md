@@ -1,8 +1,8 @@
 # Hi there, I'm Ibrahim Lukman 👋
-### Senior Full-Stack & Backend Software Engineer • React | Laravel | Python • Founder of SOFTBREIN & ComfyLearn
+### Software Engineer | AI Engineer | Tech Innovator
 
 <p align="left">
-  <a href="https://github.com/Lukzee"><img src="https://img.shields.io/badge/Status-Available%20for%20Senior%20Roles-success?style=for-the-badge&logo=statuspage" alt="Status"></a>
+  <a href="https://github.com/Lukzee"><img src="https://img.shields.io/badge/Status-Open%20to%20Remote%20Software%20Engineering%20Roles-success?style=for-the-badge&logo=statuspage" alt="Status"></a>
   <a href="mailto:ibrahimlukman189@gmail.com"><img src="https://img.shields.io/badge/Email-ibrahimlukman189%40gmail.com-blue?style=for-the-badge&logo=gmail" alt="Email"></a>
   <a href="https://x.com/tenn_whiterose"><img src="https://img.shields.io/badge/Twitter-%40tenn__whiterose-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter"></a>
   <a href="https://softbrein.com"><img src="https://img.shields.io/badge/Website-SoftBrein-ff014f?style=for-the-badge" alt="SoftBrein"></a>
@@ -13,18 +13,18 @@
 
 ## 🚀 About Me
 
-I am a results-driven **Senior Full-Stack & Backend Software Engineer** with **7+ years of experience** architecting, shipping, and operating production web, mobile, desktop, and AI-driven applications end-to-end. 
+I am a **Software Engineer** with **7+ years of experience** architecting, shipping, and operating production web, mobile, desktop, and AI-powered applications end-to-end.
 
-As founder and software engineer of **[SOFTBREIN](https://softbrein.com/)**, I run an agency-model software practice building and maintaining production platforms for schools, hospitals, and businesses across Nigeria — owning schema design, REST APIs, deployment pipelines (cPanel, Render, Netlify), and ongoing maintenance end-to-end. Institutional and enterprise client engagements include **Maxzeeton Technology**, **Nurul Huda International Academy**, **The Cloakroom**, and **Tuplant Technologies**.
+As **Lead Software Engineer** at **[SOFTBREIN](https://softbrein.com/)**, a software development company, I build and maintain production platforms for schools, hospitals, and businesses across Nigeria — owning schema design, REST APIs, deployment pipelines (cPanel, Render, Netlify), and ongoing maintenance end-to-end. Institutional and enterprise client engagements include **Maxzeeton Technology**, **Nurul Huda International Academy**, **The Cloakroom**, and **Tuplant Technologies**.
 
-I am also the founder & CEO of **[ComfyLearn](https://comfylearnhub.com/)** (Apr 2025 – Present), an AI-powered learning platform with real-time 3D interfaces (**Atina** and **Zer0**).
+I am also a **Software Engineer (Full-Stack & AI)** at **[ComfyLearn](https://comfylearnhub.com/)** (Apr 2025 – Present), an AI-powered learning platform with real-time 3D interfaces (**Atina** and **Zer0**).
 
 - 🧠 **Applied AI & CV:** Fine-tuned Transformer intent classifier (**MiniLM to ONNX**, 97.3% F1, 22.8ms CPU latency) and computer-vision biometric systems (face-api.js, WebRTC, and AI + rule-based liveness detection).
 - 🔭 **Currently Building:** [ComfyLearn](https://comfylearnhub.com/) (AI-driven SaaS edtech ecosystem), [Atina](https://comfylearnhub.com/) (3D AI adaptive mentor), and [Zer0](https://comfylearnhub.com/) (3D interactive simulation).
-- 💼 **Founder & Software Engineer:** **SOFTBREIN** (delivering production platforms across healthcare, education, e-commerce, and agritech).
+- 💼 **Lead Software Engineer:** **SOFTBREIN** (delivering production platforms across healthcare, education, e-commerce, and agritech).
 - 🎓 **Education:** Post Graduate Diploma (PGD) in Computer Science (Joseph Sarwuan Tarka University, 2025; Capstone: AI + Rule-Based Liveness Detection) • Higher National Diploma (HND) in Computer Science (Federal Polytechnic Bauchi, 2022).
 - 📜 **Certifications:** Elements of AI (University of Helsinki & Reaktor).
-- 🌍 **Work Preference:** Bauchi, Nigeria • **Open to Global Remote Roles & Strategic Contracts**.
+- 🌍 **Work Preference:** Bauchi, Nigeria • **Open to Global Remote Software Engineering Roles**.
 
 ---
 
@@ -100,25 +100,12 @@ I am also the founder & CEO of **[ComfyLearn](https://comfylearnhub.com/)** (Apr
 
 ---
 
-## 📊 GitHub Analytics & Activity
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=lukzee&show_icons=true&theme=radical&hide_border=true&title_color=ff014f&icon_color=ff014f" alt="Lukzee's GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukzee&layout=compact&theme=radical&hide_border=true&title_color=ff014f" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lukzee&theme=radical&hide_border=true&stroke=ff014f&ring=ff014f&fire=ff014f" alt="GitHub Streak" />
-</p>
-
----
-
 ## 📬 Let's Connect & Collaborate
 
-- 💼 **Portfolio:** Explore live projects, case studies & interactive CVs on my portfolio.
+- 💼 **Portfolio:** Explore live projects and case studies on my portfolio.
 - 📧 **Direct Email:** [ibrahimlukman189@gmail.com](mailto:ibrahimlukman189@gmail.com)
 - 💬 **WhatsApp / Call:** [+234 814 835 5580](tel:+2348148355580)
-- 🐦 **Twitter / X:** [@tenn_whiterose](https://x.com/tenn_whiterose) • [@SoftBrein](https://x.com/SoftBrein) • [@ComfyLearn](https://x.com/ComfyLearn)
+- 🐦 **Twitter / X:** [@tenn_whiterose](https://x.com/tenn_whiterose)
 - 🌐 **Websites:** [softbrein.com](https://softbrein.com/) • [comfylearnhub.com](https://comfylearnhub.com/) • [blog.comfylearnhub.com](https://blog.comfylearnhub.com/)
 
 <p align="center">
